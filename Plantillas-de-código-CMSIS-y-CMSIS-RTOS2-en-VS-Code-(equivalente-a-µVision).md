@@ -19,6 +19,15 @@ En Keil µVision, al añadir un fichero nuevo a un grupo aparece un diálogo con
 
 ## Plantillas disponibles en este proyecto (b2-cmsis-rtos)
 
+### `Keil::Device:STM32Cube Framework:Classic`
+
+| Plantilla | Qué genera |
+|---|---|
+| **'main' module for STM32Cube HAL** | `main.c` al estilo STM32CubeMX clásico usando los drivers **HAL** (`HAL_Init`, `SystemClock_Config`, `MX_GPIO_Init`...). |
+| **Exception Handlers and Peripheral IRQ** | `stm32f4xx_it.c` con los handlers de excepción/IRQ (HardFault, SysTick, interrupciones de periféricos) ya con sus prototipos. |
+| **MCU Specific HAL Initialization / De-Initialization** | `stm32f4xx_hal_msp.c` — callbacks MSP de HAL para inicializar/desinicializar pines y relojes de cada periférico. |
+| **'main' module for STM32Cube LL** | Igual que el primero pero usando los drivers **LL** (Low-Layer) en vez de HAL. |
+
 ### `ARM::CMSIS:RTOS2:Keil RTX5&Library`
 
 Cada una genera un `.c` con el código de creación del objeto CMSIS-RTOS2 correspondiente.
@@ -35,14 +44,7 @@ Cada una genera un `.c` con el código de creación del objeto CMSIS-RTOS2 corre
 | **RTX 'main' function** | `main.c` completo: `osKernelInitialize()`, creación del/los hilo(s) inicial(es) y `osKernelStart()`. Punto de entrada, no un objeto suelto. |
 | **RTX SVC User Table** | Tabla de llamadas SVC (supervisor call) de usuario para extender RTX a nivel de kernel. Uso avanzado, poco habitual. |
 
-### `Keil::Device:STM32Cube Framework:Classic`
 
-| Plantilla | Qué genera |
-|---|---|
-| **'main' module for STM32Cube HAL** | `main.c` al estilo STM32CubeMX clásico usando los drivers **HAL** (`HAL_Init`, `SystemClock_Config`, `MX_GPIO_Init`...). |
-| **Exception Handlers and Peripheral IRQ** | `stm32f4xx_it.c` con los handlers de excepción/IRQ (HardFault, SysTick, interrupciones de periféricos) ya con sus prototipos. |
-| **MCU Specific HAL Initialization / De-Initialization** | `stm32f4xx_hal_msp.c` — callbacks MSP de HAL para inicializar/desinicializar pines y relojes de cada periférico. |
-| **'main' module for STM32Cube LL** | Igual que el primero pero usando los drivers **LL** (Low-Layer) en vez de HAL. |
 
 ### `ARM::CMSIS:CORE`
 
