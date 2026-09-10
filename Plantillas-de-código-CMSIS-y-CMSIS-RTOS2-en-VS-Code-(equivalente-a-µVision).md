@@ -1,40 +1,27 @@
 # Plantillas de código CMSIS-RTOS2 en VS Code (equivalente a µVision)
 
-En Keil µVision, al añadir un fichero nuevo a un grupo aparece un diálogo con una
-galería de *plantillas de código* (p. ej. "CMSIS-RTOS2 Thread"). La extensión
-**Arm CMSIS Solution** para VS Code ofrece el mismo mecanismo a través de los
-llamados **user code templates**: ficheros de plantilla que los propios *packs*
-CMSIS declaran (vía el atributo `attr="template"` en su `.pdsc`) y que cualquier
-herramienta compatible con CMSIS-Pack — µVision o VS Code — puede listar.
+En Keil µVision, al añadir un fichero nuevo a un grupo aparece un diálogo con una galería de *plantillas de código* (p. ej. "CMSIS-RTOS2 Thread"). La extensión **Arm CMSIS Solution** para VS Code ofrece el mismo mecanismo a través de los llamados **user code templates**: ficheros de plantilla que los propios *packs* CMSIS declaran (vía el atributo `attr="template"` en su `.pdsc`) y que cualquier herramienta compatible con CMSIS-Pack — µVision o VS Code — puede listar.
 
 ## Cómo acceder a las plantillas
 
-1. Abre el panel **CMSIS** en la barra lateral de VS Code, con el `.csolution.yml`
-   cargado.
-2. Asegúrate de que el componente que provee la plantilla que buscas está
-   añadido al proyecto (en este caso `ARM::CMSIS:RTOS2:Keil RTX5&Library`,
+1. Abre el panel **CMSIS** en la barra lateral de VS Code, con el `.csolution.yml` cargado.
+2. Asegúrate de que el componente que provee la plantilla que buscas está añadido al proyecto (en este caso `ARM::CMSIS:RTOS2:Keil RTX5&Library`,
    gestionado desde **Manage Software Components**).
-3. En el árbol del proyecto, sobre el **target** o el **grupo de fuentes**
-   (p. ej. `Source Group 1`), usa el icono **"+" (Add new item)**.
+3. En el árbol del proyecto, sobre el **target** o el **grupo de fuentes**   (p. ej. `Source Group 1`), usa el icono **"+" (Add new item)**.
 
 <img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/e933e0e4-35fd-41d7-9f72-e1341fa7314b" />
 
-4. Se abre un cuadro de búsqueda con todas las plantillas disponibles de los
-   componentes activos en el proyecto. Escribe para filtrar (p. ej. `Thread`)
-   y selecciona la que necesites.
+4. Se abre un cuadro de búsqueda con todas las plantillas disponibles de los componentes activos en el proyecto. Escribe para filtrar (p. ej. `Thread`)   y selecciona la que necesites.
 
 <img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/d880d8d3-ccdd-4c46-adfd-932e26e56fed" />
 
-5. VS Code genera el fichero `.c` (y, si aplica, `.h`) ya relleno con el
-   código base, lo añade automáticamente al grupo correspondiente en el
-   `*.cproject.yml`, y lo abre en el editor listo para personalizar.
+5. VS Code genera el fichero `.c` (y, si aplica, `.h`) ya relleno con el código base, lo añade automáticamente al grupo correspondiente en el `*.cproject.yml`, y lo abre en el editor listo para personalizar.
 
 ## Plantillas disponibles en este proyecto (b2-cmsis-rtos)
 
 ### `ARM::CMSIS:RTOS2:Keil RTX5&Library`
 
-Cada una genera un `.c` con el código de creación del objeto CMSIS-RTOS2
-correspondiente.
+Cada una genera un `.c` con el código de creación del objeto CMSIS-RTOS2 correspondiente.
 
 | Plantilla | Qué genera |
 |---|---|
@@ -84,12 +71,6 @@ correspondiente.
 
 ## Notas
 
-- Si al buscar no aparece ninguna plantilla, revisa que el componente esté
-  realmente añadido al proyecto y que el RTE esté resuelto (**Resolve** /
+- Si al buscar no aparece ninguna plantilla, revisa que el componente esté  realmente añadido al proyecto y que el RTE esté resuelto (**Resolve** /
   `--update-rte`).
-- Las plantillas dependen de la versión del pack instalado
-  (`ARM::CMSIS-RTX`); versiones distintas pueden ofrecer un listado distinto.
-
-Crear un template de usuario.
-
-Colocar el ratón encima de "Source Group 1" y seleccionar el "+", seleccionar "Add from Component Code Template". Se despliega una lista de opciones
+- Las plantillas dependen de la versión del pack instalado   (`ARM::CMSIS-RTX`); versiones distintas pueden ofrecer un listado distinto.
