@@ -22,6 +22,9 @@ herramienta compatible con CMSIS-Pack — µVision o VS Code — puede listar.
 4. Se abre un cuadro de búsqueda con todas las plantillas disponibles de los
    componentes activos en el proyecto. Escribe para filtrar (p. ej. `Thread`)
    y selecciona la que necesites.
+
+<img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/d880d8d3-ccdd-4c46-adfd-932e26e56fed" />
+
 5. VS Code genera el fichero `.c` (y, si aplica, `.h`) ya relleno con el
    código base, lo añade automáticamente al grupo correspondiente en el
    `*.cproject.yml`, y lo abre en el editor listo para personalizar.
@@ -90,4 +93,3 @@ correspondiente.
 Crear un template de usuario.
 
 Colocar el ratón encima de "Source Group 1" y seleccionar el "+", seleccionar "Add from Component Code Template". Se despliega una lista de opciones
-<img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/d880d8d3-ccdd-4c46-adfd-932e26e56fed" />
