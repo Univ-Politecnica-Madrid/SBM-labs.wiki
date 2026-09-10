@@ -1,0 +1,1 @@
+Información de ayuda para utiliza Visual Studio Code con la extension CMSIS en lugar de Keil Microvision
