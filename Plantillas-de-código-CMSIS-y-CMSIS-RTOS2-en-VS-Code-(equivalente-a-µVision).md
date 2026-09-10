@@ -16,6 +16,9 @@ herramienta compatible con CMSIS-Pack — µVision o VS Code — puede listar.
    gestionado desde **Manage Software Components**).
 3. En el árbol del proyecto, sobre el **target** o el **grupo de fuentes**
    (p. ej. `Source Group 1`), usa el icono **"+" (Add new item)**.
+
+<img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/e933e0e4-35fd-41d7-9f72-e1341fa7314b" />
+
 4. Se abre un cuadro de búsqueda con todas las plantillas disponibles de los
    componentes activos en el proyecto. Escribe para filtrar (p. ej. `Thread`)
    y selecciona la que necesites.
@@ -85,6 +88,6 @@ correspondiente.
   (`ARM::CMSIS-RTX`); versiones distintas pueden ofrecer un listado distinto.
 
 Crear un template de usuario.
-<img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/e933e0e4-35fd-41d7-9f72-e1341fa7314b" />
+
 Colocar el ratón encima de "Source Group 1" y seleccionar el "+", seleccionar "Add from Component Code Template". Se despliega una lista de opciones
 <img width="544" height="797" alt="Screenshot 2026-09-10 182052" src="https://github.com/user-attachments/assets/d880d8d3-ccdd-4c46-adfd-932e26e56fed" />
